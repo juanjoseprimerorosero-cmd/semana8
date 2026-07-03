@@ -1,0 +1,5 @@
+1. Autenticación de Doble Factor (2FA) Obligatoria para Roles Críticos
+2. Control de Acceso Basado en Roles
+3. Cifrado de Datos en Tránsito y en Reposo
+4. Sanitización y Validación de Entradas
+5. Copias de Seguridad

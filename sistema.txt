@@ -1,0 +1,8 @@
+El comando uname -a muestra información detallada sobre el sistema operativo y el núcleo
+(kernel) de la máquina donde estás ejecutando el comando. La opción -a significa "all" (todo).
+
+El comando whoami Muestra el nombre del usuario actual con el que estás mandando comandos en la terminal.
+
+Conocer la información del sistema es una necesidad fundamental para
+cualquier administrador de servidores. Cuando ejecutas comandos como uname -a o
+whoami, estás obteniendo las piezas clave para tomar decisiones correctas.
